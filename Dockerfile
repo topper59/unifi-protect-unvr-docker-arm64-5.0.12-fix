@@ -127,7 +127,7 @@ RUN --mount=target=/var/lib/apt/lists,type=cache,sharing=private --mount=target=
         -exec rm \{} \;
 
 RUN set -euo pipefail \
-    && curl https://nginx.org/keys/nginx_signing.key | gpg --dearmor \
+    && curl -fsSL --retry 3 https://nginx.org/keys/nginx_signing.key | gpg --dearmor \
         | sudo tee /usr/share/keyrings/nginx-archive-keyring.gpg >/dev/null \
     && echo "deb [signed-by=/usr/share/keyrings/nginx-archive-keyring.gpg] https://nginx.org/packages/debian `lsb_release -cs` nginx" \
         | sudo tee /etc/apt/sources.list.d/nginx.list \
@@ -137,7 +137,7 @@ RUN set -euo pipefail \
 
 RUN --mount=target=/var/lib/apt/lists,type=cache,sharing=private --mount=target=/var/cache/apt,type=cache,sharing=private \
     set -euo pipefail \
-    && curl -sL https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor \
+    && curl -fsSL --retry 3 https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor \
         | tee /etc/apt/trusted.gpg.d/apt.postgresql.org.gpg >/dev/null \
     && echo "deb https://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" > /etc/apt/sources.list.d/postgresql.list \
     && apt-get update \
@@ -302,6 +302,8 @@ RUN \
     && touch /usr/bin/uled-ctrl \
     && chmod +x /usr/bin/uled-ctrl \
     && chown root:root /etc/sudoers.d/* \
+    # logrotate (Debian 13) skips config files not owned by root, so the UniFi ones were never rotated \
+    && chown root:root /etc/logrotate.d/* /usr/share/unifi-core/logrotate/* \
     && echo -e '\n\nexport PGHOST=127.0.0.1\n' >> /usr/lib/ulp-go/scripts/envs.sh
 
 COPY files/sbin /sbin/
