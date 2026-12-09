@@ -93,11 +93,11 @@ ARG DS_URL
 # UniFi Protect evidence verification CLI
 ARG PROTECT_VERIFY_URL
 ARG AIFC_CNS_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-console/a678-uos-deb13-arm64-1.11.0-636c4bf3-485f-4231-a1ee-902e5024b4b1.deb"
-ARG AIFC_CTR_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-controller/3b3e-uos-deb13-arm64-2.1.5-0d34fc7f-fc72-4693-b58b-dc0dd2c86878.deb"
+ARG AIFC_CTR_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-controller/2ea0-uos-deb13-arm64-2.1.6-ef21339a-2898-48d2-8811-f94b97cb8e3c.deb"
 ARG DS_STABLE_URL="https://fw-download.ubnt.com/data/ds/6406-uos-deb13-arm64-7.3.6-108c5dae-10d3-4161-8437-7254b3a4e1e1.deb"
 ARG MSF_STABLE_URL="https://fw-download.ubnt.com/data/msf/0332-uos-deb13-arm64-0.0.7-680bcb93-21c0-4b72-8592-3f5f3166189c.deb"
 ARG PROTECT_VERIFY_STABLE_URL="https://fw-download.ubnt.com/data/protect-verify/18ac-uos-deb13-arm64-2.0.0-39a79ea2-2c6e-4fba-ac64-f269b3f63cce.deb"
-# the trixie apt repo only carries ms/msr/msp/mst 5.1.290, Protect 7.3.70 needs >= 5.1.317
+# the trixie apt repo only carries ms/msr/msp/mst 5.1.290, Protect 7.3.x needs >= 5.1.317
 # (the firmware ships 5.1.319 and protect-verify 2.2.0, which are not published as separate debs)
 ARG MS_STABLE_URL="https://fw-download.ubnt.com/data/ms/b32c-uos-deb13-arm64-5.1.317-5eae6a76-f40a-431c-904d-093b97e4a19e.deb"
 ARG MSR_STABLE_URL="https://fw-download.ubnt.com/data/msr/bed2-uos-deb13-arm64-5.1.317-0198f358-184b-4012-a0a6-72cf979991c2.deb"
