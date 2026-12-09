@@ -18,7 +18,7 @@ RUN --mount=target=/var/lib/apt/lists,type=cache --mount=target=/var/cache/apt,t
     && apt-get dist-upgrade -y \
     && apt-get --purge autoremove -y \
     && mkdir -p /opt/firmware-build && cd /opt/firmware-build \
-    && if [ -z "$FW_URL" ] && [ -z "${FW_EDGE:-}" ]; then FW_URL="$(tr -d '\n' < /opt/firmware.txt)"; fi  \
+    && if [ -z "$FW_URL" ] && [ -z "${FW_EDGE:-}" ]; then FW_URL="$(tr -d '\r\n' < /opt/firmware.txt)"; fi  \
     # if FW_URL not set \
     && if [ -z "$FW_URL" ]; then { shopt -s lastpipe && wget -q --output-document - "$FW_UPDATE_URL" | \
         { if [ -n "${FW_UNSTABLE:-}" ]; then \
