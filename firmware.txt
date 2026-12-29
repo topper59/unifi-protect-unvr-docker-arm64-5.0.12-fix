@@ -1,1 +1,1 @@
-https://fw-download.ubnt.com/data/unifi-nvr/2275-UNVR-6.1.7-51d5c1ff-1a2a-50ba-847a-2323a9ad5c82.bin
+https://fw-download.ubnt.com/data/unifi-nvr/6364-UNVR-6.1.12-d6153f6d-07c9-58c3-b4ca-45c7b133b791.bin

@@ -92,21 +92,21 @@ ARG MSF_URL
 ARG DS_URL
 # UniFi Protect evidence verification CLI
 ARG PROTECT_VERIFY_URL
-ARG AIFC_CNS_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-console/a678-uos-deb13-arm64-1.11.0-636c4bf3-485f-4231-a1ee-902e5024b4b1.deb"
-ARG AIFC_CTR_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-controller/2ea0-uos-deb13-arm64-2.1.6-ef21339a-2898-48d2-8811-f94b97cb8e3c.deb"
-ARG DS_STABLE_URL="https://fw-download.ubnt.com/data/ds/6406-uos-deb13-arm64-7.3.6-108c5dae-10d3-4161-8437-7254b3a4e1e1.deb"
+ARG AIFC_CNS_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-console/9956-uos-deb13-arm64-1.11.4-6071e960-1259-4c52-9d9b-c9ff6205847d.deb"
+ARG AIFC_CTR_STABLE_URL="https://fw-download.ubnt.com/data/ai-feature-controller/543e-uos-deb13-arm64-2.1.8-7a4d87b3-aa68-4830-ab35-2e3997842604.deb"
+ARG DS_STABLE_URL="https://fw-download.ubnt.com/data/ds/b3b0-uos-deb13-arm64-7.4.14-4e627693-4f39-50aa-a69c-ef8b88c2e331.deb"
 ARG MSF_STABLE_URL="https://fw-download.ubnt.com/data/msf/0332-uos-deb13-arm64-0.0.7-680bcb93-21c0-4b72-8592-3f5f3166189c.deb"
-ARG PROTECT_VERIFY_STABLE_URL="https://fw-download.ubnt.com/data/protect-verify/18ac-uos-deb13-arm64-2.0.0-39a79ea2-2c6e-4fba-ac64-f269b3f63cce.deb"
-# the trixie apt repo only carries ms/msr/msp/mst 5.1.290, Protect 7.3.x needs >= 5.1.317
-# (the firmware ships 5.1.319 and protect-verify 2.2.0, which are not published as separate debs)
-ARG MS_STABLE_URL="https://fw-download.ubnt.com/data/ms/b32c-uos-deb13-arm64-5.1.317-5eae6a76-f40a-431c-904d-093b97e4a19e.deb"
-ARG MSR_STABLE_URL="https://fw-download.ubnt.com/data/msr/bed2-uos-deb13-arm64-5.1.317-0198f358-184b-4012-a0a6-72cf979991c2.deb"
-ARG MSP_STABLE_URL="https://fw-download.ubnt.com/data/msp/47f8-uos-deb13-arm64-5.1.317-8961b7dd-b985-48e0-b5cf-f28e5406f1af.deb"
-ARG MST_STABLE_URL="https://fw-download.ubnt.com/data/mst/18a2-uos-deb13-arm64-5.1.317-f52b6d71-817b-4b22-bf99-bac8ecc7f247.deb"
-ARG RCLONE_STABLE_URL="https://fw-download.ubnt.com/data/unifi-rclone/9d16-uos-deb13-arm64-1.74.4-9790-8567b01b-5d50-4723-a54b-eb59fae8f931.deb"
+ARG PROTECT_VERIFY_STABLE_URL="https://fw-download.ubnt.com/data/protect-verify/3836-uos-deb13-arm64-2.2.0-aeb95834-7199-54e2-aae8-464771a9434e.deb"
+# the trixie apt repo only carries ms/msr/msp/mst 5.1.290, Protect 7.4.118 needs >= 5.1.329
+# (the firmware ships msf 0.0.9, which is not published as a separate deb, Protect needs >= 0.0.7)
+ARG MS_STABLE_URL="https://fw-download.ubnt.com/data/ms/8df4-uos-deb13-arm64-5.1.329-f7bac5fe-e1cd-5262-8468-c353745bf3d6.deb"
+ARG MSR_STABLE_URL="https://fw-download.ubnt.com/data/msr/f75a-uos-deb13-arm64-5.1.329-1146c44a-47ac-5fe6-a5dc-ec4a9b31a9fe.deb"
+ARG MSP_STABLE_URL="https://fw-download.ubnt.com/data/msp/0cea-uos-deb13-arm64-5.1.329-4a1b3c6b-29e0-512f-98ec-1e32cacea58a.deb"
+ARG MST_STABLE_URL="https://fw-download.ubnt.com/data/mst/fd66-uos-deb13-arm64-5.1.329-adf0bf30-397d-52e7-8916-32440f97bf0b.deb"
+ARG RCLONE_STABLE_URL="https://fw-download.ubnt.com/data/unifi-rclone/7ea0-uos-deb13-arm64-1.74.4-1-9790-6b6dec28-95e3-439a-9836-ab864faf4489.deb"
 # unifi-user-assets (Protect >= 7.3) and its unifi-face-shared-lib dependency, same versions as in the firmware
-ARG USER_ASSETS_STABLE_URL="https://fw-download.ubnt.com/data/unifi-user-assets/e582-uos-deb13-arm64-0.6.22-6b5baf69-b8b0-49c6-800f-859eb2c5a4da.deb"
-ARG FACE_LIB_STABLE_URL="https://fw-download.ubnt.com/data/unifi-face-shared-lib/98da-uos-deb13-arm64-1.1.2-61dcce6e-64df-4d57-959a-3743a447a85f.deb"
+ARG USER_ASSETS_STABLE_URL="https://fw-download.ubnt.com/data/unifi-user-assets/a1aa-uos-deb13-arm64-0.6.25-d4de0b40-eb0b-4292-9712-88cda4260846.deb"
+ARG FACE_LIB_STABLE_URL="https://fw-download.ubnt.com/data/unifi-face-shared-lib/646f-uos-deb13-arm64-1.1.3-27a17315-d90b-5b4e-915b-fa687f948f3f.deb"
 ARG DEB_UPDATE_URL="https://fw-update.ubnt.com/api/firmware-latest?filter=eq~~product~~{product}&filter=eq~~channel~~release&filter=eq~~platform~~uos-deb13-arm64"
 RUN --mount=target=/var/lib/apt/lists,type=cache --mount=target=/var/cache/apt,type=cache \
     --mount=type=bind,source=firmware/debs,target=/opt/debs \
